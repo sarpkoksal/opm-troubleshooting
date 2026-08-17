@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "ocp-rag": {
-      "command": "/home/midu/opm-troubleshooting/bin/ocp-rag-server",
-      "args": ["--config", "/home/midu/opm-troubleshooting/rag-config.yaml"]
+      "command": "${CLAUDE_PLUGIN_ROOT}/bin/ocp-rag-server",
+      "args": ["--config", "${CLAUDE_PLUGIN_ROOT}/rag-config.yaml"]
     }
   }
 }
