@@ -1,4 +1,4 @@
-data_dir: rag-data
+data_dir: /home/skoksal/opm-troubleshooting/rag-data
 
 # Vector database backend. Every endpoint below is configurable here (or via the
 # matching OCP_RAG_* environment variable), so no hostname is hard-coded.
@@ -24,8 +24,8 @@ vector_store:
 # Embedding service (Ollama-compatible). FQDN is configurable here.
 # Env overrides: OCP_RAG_EMBEDDING_URL, OCP_RAG_EMBEDDING_MODEL
 embedding:
-  url: "http://bazzite:11434"
-  model: "qwen3-embedding:latest"
+  url: "http://127.0.0.1:11434"
+  model: "all-minilm"
 openshift:
   version: "4.22"
   docs_base_url: "https://docs.redhat.com/en/documentation/openshift_container_platform/4.22"

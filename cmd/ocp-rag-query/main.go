@@ -117,6 +117,14 @@ func run() int {
 		}
 		printSearchResult(result, *jsonOut)
 
+	case "acm":
+		result, err := engine.SearchACMDocs(ctx, query)
+		if err != nil {
+			fmt.Fprintf(os.Stderr, "Search error: %v\n", err)
+			return 1
+		}
+		printSearchResult(result, *jsonOut)
+
 	case "":
 		op := *operator
 		if op == "" {
